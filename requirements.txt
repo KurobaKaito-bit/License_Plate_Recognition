@@ -1,0 +1,7 @@
+# Thu vien phu tro. PyTorch (ban CUDA) va EasyOCR cai rieng theo huong dan
+# trong README.md, de EasyOCR khong ghi de PyTorch CUDA bang ban CPU.
+numpy
+Pillow
+opencv-python
+matplotlib
+streamlit
